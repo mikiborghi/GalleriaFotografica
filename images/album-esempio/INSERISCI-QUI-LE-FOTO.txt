@@ -1,0 +1,1 @@
+Inserisci qui le fotografie di questo album. Poi indica i percorsi in script.js.

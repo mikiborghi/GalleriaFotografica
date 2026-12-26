@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="La mia raccolta fotografica.">
+  <meta name="theme-color" content="#101010">
+  <title>Foto Gallery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Torna all'inizio"><span class="brand-mark">F.</span><span>FOTO GALLERY</span></a>
+    <a class="top-link" href="#albums">Esplora gli album <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> RACCOLTA FOTOGRAFICA</p>
+        <h1>Momenti da<br><em>conservare.</em></h1>
+        <p class="intro">Una raccolta di immagini, ricordi e piccoli dettagli da riguardare nel tempo.</p>
+        <a class="primary-link" href="#albums">SCOPRI LA GALLERIA <span>↓</span></a>
+      </div>
+      <div class="hero-art" aria-label="Anteprima fotografica">
+        <div class="hero-frame">
+          <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1400&q=85" alt="Paesaggio montano sul lago">
+          <span class="frame-caption">ARCHIVIO VISIVO · 01</span>
+        </div>
+        <span class="hero-index">01 — ∞</span>
+      </div>
+      <div class="hero-bottom"><span>FOTOGRAFIE, SENZA FRETTA.</span><span>SCORRI PER ESPLORARE ↓</span></div>
+    </section>
+
+    <section class="albums-section" id="albums">
+      <div class="section-heading">
+        <div><p class="eyebrow">LA COLLEZIONE</p><h2>Gli album<span class="accent">.</span></h2></div>
+        <p class="section-note">Ogni album raccoglie una storia diversa.</p>
+      </div>
+      <div id="album-grid" class="album-grid" aria-live="polite"></div>
+    </section>
+
+    <section id="gallery-view" class="gallery-section hidden">
+      <div class="gallery-heading">
+        <button id="back-button" class="back-button" type="button">← Tutti gli album</button>
+        <div class="gallery-title-row"><div><p class="eyebrow">ALBUM SELEZIONATO</p><h2 id="gallery-title">Album</h2><p id="gallery-description" class="section-note"></p></div>
+          <button id="download-album" class="outline-button" type="button">↓ Scarica album (.zip)</button>
+        </div>
+      </div>
+      <div id="photo-grid" class="photo-grid"></div>
+      <p id="empty-message" class="empty-message hidden">Questo album non contiene ancora fotografie.</p>
+    </section>
+  </main>
+
+  <footer><span>FOTO GALLERY</span><span>UNA COLLEZIONE PERSONALE</span><span>© <span id="year"></span></span></footer>
+
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Visualizzazione fotografia">
+    <button id="close-lightbox" class="lightbox-close" aria-label="Chiudi">×</button>
+    <button id="prev-photo" class="lightbox-arrow prev" aria-label="Foto precedente">‹</button>
+    <figure><img id="lightbox-image" src="" alt=""><figcaption><span id="lightbox-caption"></span><a id="download-photo" class="download-link" href="#" download>↓ Scarica</a></figcaption></figure>
+    <button id="next-photo" class="lightbox-arrow next" aria-label="Foto successiva">›</button>
+  </div>
+</body>
+</html>
