@@ -8,14 +8,22 @@
 const albums = [
   {
     id: "album-esempio",
-    title: "Il mio primo album",
+    title: "Workshop Bergamo",
     date: "2026",
-    description: "Una selezione di fotografie.",
-    cover: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=80",
+    cover: "images/album-esempio/bergamo-1.jpg",
     photos: [
-      { src: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1400&q=85", caption: "Paesaggio" },
-      { src: "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1400&q=85", caption: "Il lago" },
-      { src: "https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1400&q=85", caption: "L'alba" }
+      {
+        src: "images/album-esempio/bergamo-1.jpg",
+        caption: "bergamo-1"
+      },
+      {
+        src: "images/album-esempio/bergamo-2.jpg",
+        caption: "bergamo-2"
+      },
+      {
+        src: "images/album-esempio/bergamo-3.jpg",
+        caption: "bergamo-3"
+      }
     ]
   }
 ];
